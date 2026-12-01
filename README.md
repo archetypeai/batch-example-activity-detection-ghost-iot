@@ -357,4 +357,4 @@ The code is under its own licence: see [License](#license).
 
 ## License
 
-Apache 2.0 (code). The dataset is subject to its own terms; see Data attribution.
+The code is licensed under [Apache 2.0](LICENSE). The dataset is subject to its own terms; see [Data attribution](#data-attribution).
